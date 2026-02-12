@@ -1,0 +1,14 @@
+{
+  "connections": [
+    {
+      "id": "2cecc8c5-21fe-4c92-a790-1a78301bf7da",
+      "name": "Loja Dev 1",
+      "host": "localhost",
+      "port": 3306,
+      "user": "root",
+      "password": "Admin5972",
+      "database": "db_loja_dev1",
+      "createdAt": "2026-02-11T22:09:39.269Z"
+    }
+  ]
+}
